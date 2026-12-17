@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+# 演示案例由 `python -m fabverify demo --out cases` 生成，如需瘦身可取消下一行注释
+# cases/

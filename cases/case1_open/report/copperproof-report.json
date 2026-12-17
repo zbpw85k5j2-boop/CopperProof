@@ -1,0 +1,54 @@
+{
+  "tool": "copperproof",
+  "design": "BLINKY-555",
+  "time": "2026-12-15T03:52:46.380644+00:00",
+  "verdict": {
+    "netlist_equivalent": false,
+    "rotation_ok": true,
+    "creepage_ok": true,
+    "pass": false
+  },
+  "stats": {
+    "phys_nets": 11,
+    "schematic_nets": 8,
+    "pins_checked": 22,
+    "components_checked": 10
+  },
+  "issues": [
+    {
+      "kind": "OPEN",
+      "nets": [
+        "VCC"
+      ],
+      "pins": [
+        "R1.1"
+      ],
+      "x": 17.775,
+      "y": 22.5248,
+      "gap_mm": 0.1493,
+      "detail": "网络 VCC 断裂：J1.1/C2.1/U1.4/U1.8 与 R1.1 分属不同铜皮，最近间隙 0.149 mm"
+    }
+  ],
+  "rotation_findings": [],
+  "rotation_indeterminate": [
+    "TP1: 四角度表现一致（对称焊盘），旋转不可判定",
+    "TP2: 四角度表现一致（对称焊盘），旋转不可判定"
+  ],
+  "creepage": [
+    {
+      "a": "HV_L",
+      "b": "HV_N",
+      "layer": "top",
+      "clearance_mm": 1.9905,
+      "creepage_mm": 7.1,
+      "required_clearance_mm": 1.5,
+      "required_creepage_mm": 3.0,
+      "passed": true,
+      "meet": [
+        38.0,
+        23.8
+      ]
+    }
+  ],
+  "warnings": []
+}

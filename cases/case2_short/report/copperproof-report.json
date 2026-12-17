@@ -1,0 +1,61 @@
+{
+  "tool": "copperproof",
+  "design": "BLINKY-555",
+  "time": "2026-12-15T03:52:47.596718+00:00",
+  "verdict": {
+    "netlist_equivalent": false,
+    "rotation_ok": true,
+    "creepage_ok": true,
+    "pass": false
+  },
+  "stats": {
+    "phys_nets": 9,
+    "schematic_nets": 8,
+    "pins_checked": 22,
+    "components_checked": 10
+  },
+  "issues": [
+    {
+      "kind": "SHORT",
+      "nets": [
+        "DISCH",
+        "TRIG"
+      ],
+      "pins": [
+        "R2.2",
+        "U1.7",
+        "U1.6",
+        "R1.2",
+        "R2.1",
+        "C1.1"
+      ],
+      "x": 21.75,
+      "y": 15.0,
+      "gap_mm": null,
+      "detail": "铜皮桥接 DISCH/TRIG：引脚 R2.2/U1.7/U1.6/R1.2/R2.1/C1.1 被同一铜皮连通"
+    }
+  ],
+  "rotation_findings": [],
+  "rotation_indeterminate": [
+    "R2: 四角度表现一致（对称焊盘），旋转不可判定",
+    "TP1: 四角度表现一致（对称焊盘），旋转不可判定",
+    "TP2: 四角度表现一致（对称焊盘），旋转不可判定"
+  ],
+  "creepage": [
+    {
+      "a": "HV_L",
+      "b": "HV_N",
+      "layer": "top",
+      "clearance_mm": 1.9905,
+      "creepage_mm": 7.1,
+      "required_clearance_mm": 1.5,
+      "required_creepage_mm": 3.0,
+      "passed": true,
+      "meet": [
+        38.0,
+        23.8
+      ]
+    }
+  ],
+  "warnings": []
+}

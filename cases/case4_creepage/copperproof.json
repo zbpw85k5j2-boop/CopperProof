@@ -1,0 +1,14 @@
+{
+  "design": "BLINKY-555",
+  "copper": {
+    "top": "gerber/BLINKY-F_Cu.gtl",
+    "bottom": "gerber/BLINKY-B_Cu.gbl"
+  },
+  "drills": [
+    "drill/BLINKY-PTH.drl"
+  ],
+  "pnp": "asm/BLINKY-PNP.csv",
+  "bom": "asm/BLINKY-BOM.csv",
+  "netlist": "design/netlist.json",
+  "footprints": "design/footprints.json"
+}

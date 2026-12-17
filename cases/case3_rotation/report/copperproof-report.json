@@ -1,0 +1,82 @@
+{
+  "tool": "copperproof",
+  "design": "BLINKY-555",
+  "time": "2026-12-15T03:52:49.508619+00:00",
+  "verdict": {
+    "netlist_equivalent": true,
+    "rotation_ok": false,
+    "creepage_ok": true,
+    "pass": false
+  },
+  "stats": {
+    "phys_nets": 10,
+    "schematic_nets": 8,
+    "pins_checked": 20,
+    "components_checked": 10
+  },
+  "issues": [
+    {
+      "kind": "PIN_MISSING",
+      "nets": [
+        "VCC"
+      ],
+      "pins": [
+        "C2.1"
+      ],
+      "x": null,
+      "y": null,
+      "gap_mm": null,
+      "detail": "原理图引脚在坐标文件/铜皮中无对应焊盘"
+    },
+    {
+      "kind": "PIN_MISSING",
+      "nets": [
+        "GND"
+      ],
+      "pins": [
+        "C2.2"
+      ],
+      "x": null,
+      "y": null,
+      "gap_mm": null,
+      "detail": "原理图引脚在坐标文件/铜皮中无对应焊盘"
+    }
+  ],
+  "rotation_findings": [
+    {
+      "ref": "C2",
+      "footprint": "ELEC_CP",
+      "reported": 90.0,
+      "best": 0.0,
+      "offset": -90.0,
+      "x": 10.0,
+      "y": 24.0,
+      "evidence": "按坐标角度 90.0°：脱铜 2、网络不符 0（pad1 脱铜；pad2 脱铜）；按 0.0° 全部吻合",
+      "polarized": true
+    }
+  ],
+  "rotation_indeterminate": [
+    "TP1: 四角度表现一致（对称焊盘），旋转不可判定",
+    "TP2: 四角度表现一致（对称焊盘），旋转不可判定"
+  ],
+  "creepage": [
+    {
+      "a": "HV_L",
+      "b": "HV_N",
+      "layer": "top",
+      "clearance_mm": 1.9905,
+      "creepage_mm": 7.1,
+      "required_clearance_mm": 1.5,
+      "required_creepage_mm": 3.0,
+      "passed": true,
+      "meet": [
+        38.0,
+        23.8
+      ]
+    }
+  ],
+  "warnings": [
+    "C2.1: 焊盘(10.000,25.600) 未落在 top 层任何铜皮上",
+    "C2.2: 焊盘(10.000,22.400) 未落在 top 层任何铜皮上"
+  ]
+}
